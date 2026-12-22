@@ -26,7 +26,6 @@ Launch code on Microsoft visual basic with Live Server extension installed
 # Built with
 
 * "https://openweathermap.org/api" - API Used
-* "c81ca57d940959145c48fc7a13f44247" - API key used
 * "https://api.openweathermap.org/data/2.5/weather?units=metric&q=" - API Url
 
 # Authors
